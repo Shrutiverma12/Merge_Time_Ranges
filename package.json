@@ -1,0 +1,12 @@
+{
+  "name": "mergetimerange",
+  "version": "1.0.0",
+  "main": "mergeTimeRanges.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Shruti Verma",
+  "license": "ISC",
+  "description": ""
+}
